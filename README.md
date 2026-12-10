@@ -3,6 +3,9 @@
 Counting vehicles in video is not a detection problem alone: a car visible for 3 seconds at 30 fps would be counted 90 times. This project combines a detector with a multi-object tracker so each vehicle keeps one ID, and counts it once when it crosses a virtual line.
 
 ![result](assets/vehicle_counting_preview.gif)
+
+**Demo** (captioned real output of the YOLOv8 + ByteTrack pipeline, about 35 s): [full video with captions](assets/demo.mp4)
+
 Full result video: [`vehicle-counting-result_2.mp4`](vehicle-counting-result_2.mp4)
 
 ## Pipeline
